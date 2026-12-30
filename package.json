@@ -1,0 +1,12 @@
+{
+  "name": "jobsphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JobSphere — Your Career. Your Opportunity. Full-stack MERN Job Portal",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed"
+  }
+}

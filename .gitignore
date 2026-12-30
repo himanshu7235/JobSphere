@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Uploads & local dev DB
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/
+JobSphere/
+
+# Logs & OS
+*.log
+.DS_Store
+.vscode/
+.idea/
